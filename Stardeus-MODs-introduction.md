@@ -27,11 +27,11 @@ MOD に追加された時点で有効化され、すぐに遊べる状態とな�
 
 3. Rubber Trees
      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886179576">Workshopページへ</a><br>
-    「ゴムの木」プランターで育てる木に、ゴムの木を追加します。ゴムの木からは、ゴムを収集できます。<br>
+    「ゴムの木」大型プランターで育てる木に、ゴムの木を追加します。ゴムの木からは、ゴムを収集できます。<br>
 
 4. More beverages (Tea)
      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2880506654">Workshopページへ</a><br>
-    「もっと飲み物（紅茶）」飲み物に紅茶を追加します。ドリンクメーカーを追加し、アップグレードモジュールで、自動生成をできる様にします。<br>
+    「もっと飲み物（紅茶）」プランターで育てる木に、茶の木を追加します。飲み物に紅茶を追加します。ドリンクメーカーを追加し、アップグレードモジュールで、自動生成をできる様にします。<br>
 
 5. Sculptures
      <a href="https://steamcommunity.com/workshop/filedetails/?id=2890225476">Workshopページへ</a><br>
