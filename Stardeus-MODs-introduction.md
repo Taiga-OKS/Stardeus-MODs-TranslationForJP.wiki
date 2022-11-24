@@ -16,7 +16,7 @@ MOD に追加された時点で有効化され、すぐに遊べる状態とな�
 ## Stardeus MODs の紹介
 1. More Strage!
      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2874935832">Workshopページへ</a><br>
-    「もっとストレージを！」ストレージの種類を追加します。<br>
+    ・「もっとストレージを！」ストレージの種類を追加します。<br>
         資材倉庫 Advance、資材倉庫 Ex、資材収納庫 mini、資材収納庫 M、資材収納庫 S、資材収納庫 R<br>
         冷蔵庫 2.0、量子型冷蔵庫、ビバレッジクーラー 2.0、ビバレッジ量子クーラー、クーラー Advance<br>
 
