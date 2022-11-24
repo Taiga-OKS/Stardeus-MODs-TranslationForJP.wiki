@@ -11,3 +11,27 @@ MOD に追加された時点で有効化され、すぐに遊べる状態とな�
 _注意）有効化された状態でプレイすると、本体のセーブデータにMOD情報が残り、無効化してプレイした時にセーブデータに無効なアイテムとして削除されます。_
 　　　_この削除時に不具合があると、いつまでも読み込みエラーが出る場合があります。_
 　　　_MODを有効・無効化する場合は、その点を十分に気をつけて管理してください。_
+
+## Stardeus MODs の紹介
+1. More Strage!
+     <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2874935832">Workshopページへ</a><br>
+    「もっとストレージを！」ストレージの種類を追加します。<br>
+        資材倉庫 Advance、資材倉庫 Ex、資材収納庫 mini、資材収納庫 M、資材収納庫 S、資材収納庫 R<br>
+        冷蔵庫 2.0、量子型冷蔵庫、ビバレッジクーラー 2.0、ビバレッジ量子クーラー、クーラー Advance<br>
+
+2. Merchants
+     <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886154274">Workshopページへ</a><br>
+    「商人達」交易商人を種類を追加します。<br>
+        バルク品取扱業者、人身売買業者、物流品業者、特殊品目商売人<br>
+
+3. Rubber Trees
+     <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886179576">Workshopページへ</a><br>
+    「ゴムの木」プランターで育てる木に、ゴムの木を追加します。ゴムの木からは、ゴムを収集できます。<br>
+
+4. More beverages (Tea)
+     <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2880506654">Workshopページへ</a><br>
+    「もっと飲み物（紅茶）」飲み物に紅茶を追加します。ドリンクメーカーを追加し、アップグレードモジュールで、自動生成をできる様にします。<br>
+
+5. Sculpture
+     <a href="https://steamcommunity.com/workshop/filedetails/?id=2890225476">Workshopページへ</a><br>
+    「彫刻」彫刻作業台にて、彫刻を造れる様になります。彫刻は木彫と石彫の２種類。製作者のスキルレベルに応じて、彫刻の質も変化します。
