@@ -33,6 +33,6 @@ MOD に追加された時点で有効化され、すぐに遊べる状態とな�
      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2880506654">Workshopページへ</a><br>
     「もっと飲み物（紅茶）」飲み物に紅茶を追加します。ドリンクメーカーを追加し、アップグレードモジュールで、自動生成をできる様にします。<br>
 
-5. Sculpture
+5. Sculptures
      <a href="https://steamcommunity.com/workshop/filedetails/?id=2890225476">Workshopページへ</a><br>
     「彫刻」彫刻作業台にて、彫刻を造れる様になります。彫刻は木彫と石彫の２種類。製作者のスキルレベルに応じて、彫刻の質も変化します。
