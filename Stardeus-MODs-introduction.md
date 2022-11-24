@@ -1,6 +1,6 @@
 # Stardeus-MODs-TranslationForJP wiki にようこそ！
 
-私個人が気になっている **Stardeus MODs** の内容の紹介をメインに記載しています。
+私個人が気に入って翻訳した **Stardeus MODs** の内容の紹介をメインに記載しています。
 
 ## MOD について
 Stardeus は MOD を使用して、アイテムを追加したりして、ゲームをより楽しく遊べる様に拡張できます。
