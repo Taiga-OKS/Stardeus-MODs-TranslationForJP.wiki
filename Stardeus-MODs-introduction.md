@@ -22,17 +22,21 @@ MOD に追加された時点で有効化され、すぐに遊べる状態とな�
 
 2. Merchants
      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886154274">Workshopページへ</a><br>
-    「商人達」交易商人の種類を追加します。<br>
+    ・「商人達」<br>
+        交易商人の種類を追加します。<br>
         バルク品取扱業者、人身売買業者、物流品業者、特殊品目商売人<br>
 
 3. Rubber Trees
      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886179576">Workshopページへ</a><br>
-    「ゴムの木」大型プランターで育てる木に、「ゴムの木」を追加します。ゴムの木からは、ゴムを収集できます。<br>
+    ・「ゴムの木」<br>
+        大型プランターで育てる木に、「ゴムの木」を追加します。ゴムの木からは、ゴムを収集できます。<br>
 
 4. More beverages (Tea)
      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2880506654">Workshopページへ</a><br>
-    「もっと飲み物（紅茶）」プランターで育てる木に、「茶の木」を追加します。飲み物に紅茶を追加します。ドリンクメーカーを追加し、アップグレードモジュールで、自動生成をできる様にします。<br>
+    ・「もっと飲み物（紅茶）」<br>
+        プランターで育てる木に、「茶の木」を追加します。飲み物に「紅茶」を追加します。ドリンクメーカーを追加し、「アップグレードモジュール」で、自動生成をできる様にします。<br>
 
 5. Sculptures
      <a href="https://steamcommunity.com/workshop/filedetails/?id=2890225476">Workshopページへ</a><br>
-    「彫刻」追加された「彫刻作業台」にて、彫刻を造れる様になります。彫刻は木彫と石彫の２種類。製作者のスキルレベルに応じて、彫刻の質も変化します。
+    ・「彫刻」<br>
+        追加された「彫刻作業台」にて、彫刻を造れる様になります。彫刻は木彫と石彫の２種類。製作者にスキルレベルを追加し、それに応じて彫刻の質も変化します。
