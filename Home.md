@@ -21,7 +21,7 @@ _注意）有効化された状態でプレイすると、本体のセーブデ�
 
 2. Merchants
      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886154274">Workshopページへ</a><br>
-    「商人達」交易商人を種類を追加します。<br>
+    「商人達」交易商人の種類を追加します。<br>
         バルク品取扱業者、人身売買業者、物流品業者、特殊品目商売人<br>
 
 3. Rubber Trees
