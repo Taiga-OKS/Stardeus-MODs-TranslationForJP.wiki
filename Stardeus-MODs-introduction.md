@@ -1,6 +1,6 @@
 # Stardeus-MODs-TranslationForJP wiki にようこそ！
 
-私個人が気に入って翻訳した **Stardeus MODs** の内容の紹介をメインに記載しています。
+私個人が気に入って日本語に翻訳した **Stardeus MODs** の内容の紹介をメインに記載しています。
 
 ## MOD について
 Stardeus は MOD を使用することで、アイテムを追加したりして、ゲームをより楽しく遊べる様に拡張できます。
@@ -41,3 +41,7 @@ MOD に追加された時点で有効化され、すぐに遊べる状態とな�
      <a href="https://steamcommunity.com/workshop/filedetails/?id=2890225476">Workshopページへ</a><br>
     ・「彫刻」<br>
         追加された「彫刻作業台」にて、彫刻を造れる様になります。彫刻は木彫と石彫の２種類。製作者にスキルレベルを追加し、それに応じて彫刻の質も変化します。
+
+## Stardeus MOD 日本語化の方法
+    MODs 本体のある[ Translations ]ディレクトリ内に、[ Japanese.csv ]を置く事で、Stardeus の言語設定で Japanese を選択すると、日本語の翻訳が表示される様になる。<br>
+    Stardeus を起動し、MOD を選択した後、MOD 情報欄の[ 開く ]からMODsのディレクトリを開くことができます。
