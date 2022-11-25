@@ -42,6 +42,6 @@ MOD に追加された時点で有効化され、すぐに遊べる状態とな�
     ・「彫刻」<br>
         追加された「彫刻作業台」にて、彫刻を造れる様になります。彫刻は木彫と石彫の２種類。製作者にスキルレベルを追加し、それに応じて彫刻の質も変化します。
 
-# Stardeus MOD 日本語化の方法
-    MODs 本体のある[ Translations ]ディレクトリ内に、[ Japanese.csv ]を置く事で、Stardeus の言語設定で Japanese を選択すると、日本語の翻訳が表示される様になる。<br>
-    Stardeus を起動し、MOD を選択した後、MOD 情報欄の[ 開く ]からMODsのディレクトリを開くことができます。
+## Stardeus MOD 日本語化の方法
+MODs 本体のある[ Translations ]ディレクトリ内に、[ Japanese.csv ]を置く事で、Stardeus の言語設定で Japanese を選択すると、日本語の翻訳が表示される様になる。<br>
+Stardeus を起動し、MOD を選択した後、MOD 情報欄の[ 開く ]からMODsのディレクトリを開くことができます。
