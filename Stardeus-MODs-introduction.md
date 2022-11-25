@@ -1,4 +1,4 @@
-# Stardeus-MODs-TranslationForJP wiki にようこそ！
+# Stardeus MODs Translation For Japanese wiki にようこそ！
 
 私個人が気に入って日本語に翻訳した **Stardeus MODs** の内容の紹介をメインに記載しています。
 
